@@ -1,12 +1,13 @@
 # Hi there 👋
 
- :computer: **Programador JR**  
+ :computer: **Programador Full Stack**  
  :books: Manejo de 4 idiomas  
  🇻🇪 Venezolano en Argentina 🇦🇷  
 
 ## 🌐 Contacto
 
 [🌎 Website](https://github.com/carlosrios23)
+[🌎 Website](https://www.linkedin.com/in/imcarlosrios/)
 
 ## ⚡ Actividad reciente
 
